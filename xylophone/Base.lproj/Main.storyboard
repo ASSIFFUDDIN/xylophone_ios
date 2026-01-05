@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24412" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina4_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24405"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="xylophone" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="568"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" axis="vertical" distribution="fillEqually" spacing="3" translatesAutoresizingMaskIntoConstraints="NO" id="2em-3g-n4z">
+                                <rect key="frame" x="3" y="20" width="314" height="548"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="5Ld-Tz-SvB">
+                                        <rect key="frame" x="0.0" y="0.0" width="314" height="75.5"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="N2k-qm-sY9">
+                                                <rect key="frame" x="0.0" y="0.0" width="314" height="75.5"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="A"/>
+                                                <connections>
+                                                    <action selector="buttonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="AxX-kK-KR4"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstAttribute="trailing" secondItem="N2k-qm-sY9" secondAttribute="trailing" id="S39-WX-5vY"/>
+                                            <constraint firstAttribute="bottom" secondItem="N2k-qm-sY9" secondAttribute="bottom" id="SFz-xs-1AV"/>
+                                            <constraint firstItem="N2k-qm-sY9" firstAttribute="leading" secondItem="5Ld-Tz-SvB" secondAttribute="leading" id="pRx-ya-1WW"/>
+                                            <constraint firstItem="N2k-qm-sY9" firstAttribute="top" secondItem="5Ld-Tz-SvB" secondAttribute="top" id="zqp-HB-WpY"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="x7U-tB-UMo">
+                                        <rect key="frame" x="0.0" y="78.5" width="314" height="76"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Vu7-1q-GhB">
+                                                <rect key="frame" x="6" y="0.0" width="302" height="76"/>
+                                                <color key="tintColor" systemColor="systemBrownColor"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="B"/>
+                                                <connections>
+                                                    <action selector="buttonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="GTy-v2-chG"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstItem="Vu7-1q-GhB" firstAttribute="leading" secondItem="x7U-tB-UMo" secondAttribute="leading" constant="6" id="9DY-gG-rMC"/>
+                                            <constraint firstItem="Vu7-1q-GhB" firstAttribute="top" secondItem="x7U-tB-UMo" secondAttribute="top" id="Kh4-JJ-Fni"/>
+                                            <constraint firstAttribute="trailing" secondItem="Vu7-1q-GhB" secondAttribute="trailing" constant="6" id="M03-2Z-6R0"/>
+                                            <constraint firstAttribute="bottom" secondItem="Vu7-1q-GhB" secondAttribute="bottom" id="tmE-SJ-Mb8"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="TMb-iu-aV6">
+                                        <rect key="frame" x="0.0" y="157.5" width="314" height="75.5"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vWY-Tj-Xo7">
+                                                <rect key="frame" x="12" y="0.0" width="290" height="75.5"/>
+                                                <color key="tintColor" systemColor="systemCyanColor"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="C"/>
+                                                <connections>
+                                                    <action selector="buttonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="BrF-KC-mc9"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstItem="vWY-Tj-Xo7" firstAttribute="top" secondItem="TMb-iu-aV6" secondAttribute="top" id="Rnf-7d-fpl"/>
+                                            <constraint firstItem="vWY-Tj-Xo7" firstAttribute="leading" secondItem="TMb-iu-aV6" secondAttribute="leading" constant="12" id="cvN-wl-UfT"/>
+                                            <constraint firstAttribute="bottom" secondItem="vWY-Tj-Xo7" secondAttribute="bottom" id="oGO-r9-jbI"/>
+                                            <constraint firstAttribute="trailing" secondItem="vWY-Tj-Xo7" secondAttribute="trailing" constant="12" id="zAz-fD-afm"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="O72-Pt-8p1">
+                                        <rect key="frame" x="0.0" y="236" width="314" height="76"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="LnY-6G-pch">
+                                                <rect key="frame" x="18" y="0.0" width="278" height="76"/>
+                                                <color key="tintColor" systemColor="systemGreenColor"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="D"/>
+                                                <connections>
+                                                    <action selector="buttonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="s4n-Gj-Aq9"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstItem="LnY-6G-pch" firstAttribute="top" secondItem="O72-Pt-8p1" secondAttribute="top" id="86d-Mt-U2x"/>
+                                            <constraint firstAttribute="bottom" secondItem="LnY-6G-pch" secondAttribute="bottom" id="Btm-42-PNb"/>
+                                            <constraint firstAttribute="trailing" secondItem="LnY-6G-pch" secondAttribute="trailing" constant="18" id="TVv-af-hpv"/>
+                                            <constraint firstItem="LnY-6G-pch" firstAttribute="leading" secondItem="O72-Pt-8p1" secondAttribute="leading" constant="18" id="nBW-J2-MsH"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MSn-OX-n8g">
+                                        <rect key="frame" x="0.0" y="315" width="314" height="75.5"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="7bI-bq-zpz">
+                                                <rect key="frame" x="24" y="0.0" width="266" height="75.5"/>
+                                                <color key="tintColor" systemColor="systemIndigoColor"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="E"/>
+                                                <connections>
+                                                    <action selector="buttonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="w11-3E-5f1"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstAttribute="bottom" secondItem="7bI-bq-zpz" secondAttribute="bottom" id="4mb-ZO-JDE"/>
+                                            <constraint firstItem="7bI-bq-zpz" firstAttribute="leading" secondItem="MSn-OX-n8g" secondAttribute="leading" constant="24" id="KkO-7o-l4v"/>
+                                            <constraint firstAttribute="trailing" secondItem="7bI-bq-zpz" secondAttribute="trailing" constant="24" id="Oio-Bv-gcU"/>
+                                            <constraint firstItem="7bI-bq-zpz" firstAttribute="top" secondItem="MSn-OX-n8g" secondAttribute="top" id="fI6-yx-IhO"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="AWt-Dn-ZEc">
+                                        <rect key="frame" x="0.0" y="393.5" width="314" height="76"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="S2d-ob-FUV">
+                                                <rect key="frame" x="30" y="0.0" width="254" height="76"/>
+                                                <color key="tintColor" systemColor="systemMintColor"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="F"/>
+                                                <connections>
+                                                    <action selector="buttonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="NcT-qc-4At"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstItem="S2d-ob-FUV" firstAttribute="leading" secondItem="AWt-Dn-ZEc" secondAttribute="leading" constant="30" id="5Ic-SL-3ws"/>
+                                            <constraint firstAttribute="trailing" secondItem="S2d-ob-FUV" secondAttribute="trailing" constant="30" id="84R-UA-zuC"/>
+                                            <constraint firstItem="S2d-ob-FUV" firstAttribute="top" secondItem="AWt-Dn-ZEc" secondAttribute="top" id="Ll6-ow-Vcw"/>
+                                            <constraint firstAttribute="bottom" secondItem="S2d-ob-FUV" secondAttribute="bottom" id="fhO-hb-v0O"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="JeJ-qM-crC">
+                                        <rect key="frame" x="0.0" y="472.5" width="314" height="75.5"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="awX-L0-XBj">
+                                                <rect key="frame" x="36" y="0.0" width="242" height="75.5"/>
+                                                <color key="tintColor" systemColor="systemOrangeColor"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="G"/>
+                                                <connections>
+                                                    <action selector="buttonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="2sY-dI-J7W"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstAttribute="trailing" secondItem="awX-L0-XBj" secondAttribute="trailing" constant="36" id="2XB-2v-7oP"/>
+                                            <constraint firstItem="awX-L0-XBj" firstAttribute="top" secondItem="JeJ-qM-crC" secondAttribute="top" id="Bgf-mY-ujA"/>
+                                            <constraint firstAttribute="bottom" secondItem="awX-L0-XBj" secondAttribute="bottom" id="Zxi-6q-CJU"/>
+                                            <constraint firstItem="awX-L0-XBj" firstAttribute="leading" secondItem="JeJ-qM-crC" secondAttribute="leading" constant="36" id="pgk-Jl-axj"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" red="0.26236508455397711" green="0.28351920963982463" blue="0.57607421874999998" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                        <constraints>
+                            <constraint firstItem="2em-3g-n4z" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="9Tc-n0-1cB"/>
+                            <constraint firstItem="2em-3g-n4z" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="3" id="Yfp-lC-obe"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="2em-3g-n4z" secondAttribute="trailing" constant="3" id="nYS-f5-aTc"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="2em-3g-n4z" secondAttribute="bottom" id="xXM-cF-7be"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="138" y="93"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBrownColor">
+            <color red="0.63529411759999999" green="0.51764705879999995" blue="0.36862745099999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemCyanColor">
+            <color red="0.1960784314" green="0.67843137249999996" blue="0.90196078430000004" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGreenColor">
+            <color red="0.20392156859999999" green="0.78039215689999997" blue="0.34901960780000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemIndigoColor">
+            <color red="0.34509803919999998" green="0.33725490200000002" blue="0.83921568629999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemMintColor">
+            <color red="0.0" green="0.78039215689999997" blue="0.74509803919999995" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemOrangeColor">
+            <color red="1" green="0.58431372550000005" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
